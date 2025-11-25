@@ -1,0 +1,58 @@
+{
+  "functions": [
+    {
+      "description": "Ask Claude AI a question about your data",
+      "id": "COPILOT_ASK",
+      "name": "COPILOT.ASK",
+      "parameters": [
+        {
+          "description": "The question to ask Claude AI",
+          "name": "question",
+          "type": "string"
+        },
+        {
+          "description": "Optional range to analyze",
+          "name": "range",
+          "type": "any",
+          "optional": true
+        }
+      ],
+      "result": {
+        "type": "string",
+        "description": "Claude AI's response"
+      }
+    },
+    {
+      "description": "Analyze data using Claude AI",
+      "id": "COPILOT_ANALYZE",
+      "name": "COPILOT.ANALYZE",
+      "parameters": [
+        {
+          "description": "Range of data to analyze",
+          "name": "range",
+          "type": "any"
+        }
+      ],
+      "result": {
+        "type": "string",
+        "description": "Data analysis insights"
+      }
+    },
+    {
+      "description": "Get formula suggestions from natural language",
+      "id": "COPILOT_FORMULA",
+      "name": "COPILOT.FORMULA",
+      "parameters": [
+        {
+          "description": "Describe what you want the formula to do",
+          "name": "description",
+          "type": "string"
+        }
+      ],
+      "result": {
+        "type": "string",
+        "description": "Suggested Excel formula"
+      }
+    }
+  ]
+}
